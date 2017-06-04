@@ -10,6 +10,7 @@
 - https://git.kernel.org/pub/scm/git/git.git/tree/Documentation/SubmittingPatches?id=HEAD
 - https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project
 - http://willi.am/blog/2014/05/06/git-for-devs-who-cant-commit-good/
+- https://tomayko.com/blog/2008/the-thing-about-git
 
 ## Handling pull requests (squashing, etc)
 - http://blog.adamspiers.org/2015/03/24/why-and-how-to-correctly-amend-github-pull-requests/
