@@ -23,6 +23,7 @@
 - http://blog.endpoint.com/2014/05/git-workflows-that-work.html
 - https://guides.github.com/introduction/flow/index.html
 - http://nvie.com/posts/a-successful-git-branching-model/
+- http://blog.osteele.com/2008/05/commit-policies/
 
 ## Security
 - https://mikegerwitz.com/papers/git-horror-story
