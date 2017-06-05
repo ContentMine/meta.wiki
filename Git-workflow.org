@@ -1,0 +1,18 @@
+#+FILETAGS: :contentmine:
+#+OPTIONS: num:0
+#+OPTIONS: H:7
+#+OPTIONS: toc:nil
+#+BEGIN_SRC ditaa :file github-flow-diagram.png
+    +--------+   +-------+    +-------+
+    |        | --+ ditaa +--> |       |
+    |  Text  |   +-------+    |diagram|
+    |Document|   |!magic!|    |       |
+    |     {d}|   |       |    |       |
+    +---+----+   +-------+    +-------+
+        :                         ^
+        |       Lots of work      |
+        +-------------------------+
+#+END_SRC
+
+#+RESULTS:
+[[file:github-flow-diagram.png]]
