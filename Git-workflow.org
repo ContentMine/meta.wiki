@@ -2,17 +2,42 @@
 #+OPTIONS: num:0
 #+OPTIONS: H:7
 #+OPTIONS: toc:nil
-#+BEGIN_SRC ditaa :file github-flow-diagram.png
-    +--------+   +-------+    +-------+
-    |        | --+ ditaa +--> |       |
-    |  Text  |   +-------+    |diagram|
-    |Document|   |!magic!|    |       |
-    |     {d}|   |       |    |       |
-    +---+----+   +-------+    +-------+
-        :                         ^
-        |       Lots of work      |
-        +-------------------------+
-#+END_SRC
 
-#+RESULTS:
-[[file:github-flow-diagram.png]]
+#+ATTR_HTML: alt="Diagram of proposed Git workflow."
+[[https://raw.githubusercontent.com/wiki/ContentMine/meta/github-flow-diagram.png]]
+
+Editable [ditaa](http://ditaa.sourceforge.net/) code for above diagram:
+#+BEGIN_SRC ditaa :file github-flow-diagram.png
+         GitHub fork
+      +----------------------+--------------+-------------------+-------------+
+      |                      |              |                   |             |
+      |                      v              v                   v             v
++-----+-----+              +---------+    +---------------+    +--------+    +--------+
+|ContentMine|              |@petermr |    |@sampablokuper |    |@jkbcm  |    |@tarrow |
+|remote     |              |remote   |    |remote         |    |remote  |    |remote  |
++-+---+-----+              +-+----+--+    +-+----+--------+    +-+----+-+    +-+----+-+
+  |   ^                      | ^  |         | ^  |               | ^  |        | ^  |
+  |   | GitHub pull request  | |  |         | |  |               | |  |        | |  |
+  |   +----------------------+-|--|---------+-|--|---------------+-|--|--------+ |  |
+  |                            |  |           |  |                 |  |          |  |
+  |                            |  |           |  |                 |  |          |  |      
+  |                            |  |           |  |                 |  |          |  |      
+  |                            |  |           |  |                 |  |          |  |      
+  |                            |  |           |  |                 |  |          |  |      
+  |                            |  |pull       |  |                 |  |          |  |
+  +-------------------------------+--------------+--------------------+-------------+
+                               |  |           |  |                 |  |          |  |           
+                               |  |           |  |                 |  |          |  |           
+                               |  |           |  |                 |  |          |  |           
+                               |  |           |  |                 |  |          |  |           
+                               |  |           |  |                 |  |          |  |           
+                               |  |           |  |                 |  |          |  |           
+                               |  |           |  |                 |  |          |  |           
+                           push|  |       push|  |             push|  |      push|  |           
+                               |  |           |  |                 |  |          |  |           
+                               |  v           |  v                 |  v          |  v            
+                          +----+----+     +---+-----------+    +---+----+    +---+----+
+                          |@petermr |     |@sampablokuper |    |@jkbcm  |    |@tarrow |
+                          |local    |     |local          |    |local   |    |local   |
+                          +---------+     +---------------+    +--------+    +--------+
+#+END_SRC
