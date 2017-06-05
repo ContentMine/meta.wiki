@@ -6,7 +6,7 @@
 #+ATTR_HTML: alt="Diagram of proposed Git workflow."
 [[https://raw.githubusercontent.com/wiki/ContentMine/meta/github-flow-diagram.png]]
 
-Editable [ditaa](http://ditaa.sourceforge.net/) code for above diagram:
+Editable [[http://ditaa.sourceforge.net/][ditaa]] code for above diagram:
 #+BEGIN_SRC ditaa :file github-flow-diagram.png
          GitHub fork
       +----------------------+--------------+-------------------+-------------+
