@@ -31,3 +31,6 @@
 
 ## Merging
 - http://www.drdobbs.com/tools/three-way-merging-a-look-under-the-hood/240164902
+
+## Submodules
+- https://longair.net/blog/2010/06/02/git-submodules-explained/
