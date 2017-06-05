@@ -26,11 +26,11 @@
 - http://nvie.com/posts/a-successful-git-branching-model/
 - http://blog.osteele.com/2008/05/commit-policies/
 
-## Security
-- https://mikegerwitz.com/papers/git-horror-story
-
 ## Merging
 - http://www.drdobbs.com/tools/three-way-merging-a-look-under-the-hood/240164902
 
 ## Submodules
 - https://longair.net/blog/2010/06/02/git-submodules-explained/
+
+## Security
+- https://mikegerwitz.com/papers/git-horror-story
