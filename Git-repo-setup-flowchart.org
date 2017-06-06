@@ -5,7 +5,7 @@
 
 The [[https://github.com/ContentMine/meta/issues/11][proposed git workflow for the AMI stack]] is based on [[https://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project#_github_flow][The GitHub Flow]].
 
-In order to set up suitable remote and local Git repositories for yourself, for any given module within the AMI stack (e.g. `euclid`, or `svg`), please follow this flowchart
+In order to set up suitable remote and local Git repositories for yourself, for any given module within the AMI stack (e.g. ~euclid~, or ~svg~), please follow this flowchart
 
 #+ATTR_HTML: alt="Flowchart showing steps to set up local and remote repos."
 [[https://raw.githubusercontent.com/wiki/ContentMine/meta/images/git-flowchart.png]]
