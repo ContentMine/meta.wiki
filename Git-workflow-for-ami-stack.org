@@ -1,0 +1,87 @@
+#+FILETAGS: :contentmine:
+#+OPTIONS: num:0
+#+OPTIONS: H:7
+#+OPTIONS: toc:nil
+
+The [[https://github.com/ContentMine/meta/issues/11][proposed git workflow for the AMI stack]] is based on [[https://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project#_github_flow][The GitHub Flow]].
+
+In order to set up suitable remote and local Git repositories for yourself, please follow this flowchart
+
+#+ATTR_HTML: alt="Flowchart showing steps to set up local and remote repos."
+[[https://raw.githubusercontent.com/wiki/ContentMine/meta/images/git-flowchart.png]]
+
+
+Editable [[http://plantuml.com][PlantUML]] code for above diagram:
+
+#+BEGIN_SRC plantuml :file images/git-flowchart.png
+@startuml
+skinparam dpi 150
+
+start
+
+  :Ensure you are logged in to GitHub;
+
+if (You already have your own Git remote for that AMI module?) then (no)
+  :Browse to the GitHub page for that module\n(e.g. __https://github.com/ContentMine/svg__;
+  :Click the "Fork" button (near top right);
+else (yes)
+endif
+
+  :Browse to the GitHub page for your own remote,
+   e.g. __https://github.com/petermr/svg__;
+  :Click the "Clone or download" button;
+  :In the drop-down, ensure that **Clone with SSH** is
+   stated and the URL begins __git@github.com:...__;
+  :Copy the URL to the clipboard;
+
+if (You already have a local repository to which you want to add //your// remote?) then (no)
+  :Use your CLI to (create and) navigate to the
+   directory where you want to clone that remote;
+  :At your CLI, run **//""git clone <url>""//**, pasting
+   the URL in place of **//""<url>""//**;
+  :Rename your own remote from "origin" to your
+   initials, e.g. **//""git remote rename origin pmr""//**;
+else (yes)
+  :Use your CLI to navigate to that local repository;
+  :Ensure you do not already have a remote named after
+   your initials (e.g. run **//""git remote""//** to check);
+  :At your CLI, run **//""git remote add <initials> <url>""//**,
+   where **//""<initials>""//** are your initials (e.g. **//""pmr""//**)
+   and **//""<url>""//** is the URL you copied;
+endif
+
+  :Run **//""git remote --verbose""//**;
+
+if (Your local repository is aware of ContentMine's remote,
+   e.g. __https://github.com/ContentMine/svg.git__) then (no)
+  :Browse to the GitHub page for that module\n(e.g. __https://github.com/ContentMine/svg__;
+  :Click the "Clone or download" button;
+  :In the drop-down, ensure that **Clone with HTTPS** is
+   stated and the URL begins __https://github.com/...__;
+  :Copy the URL to the clipboard;
+  :Run **//""git remote add origin <url>""//**, pasting the
+   URL you copied;
+else (yes)
+  if (Your local repository calls it "origin") then (no)
+    :Rename that remote to "origin" from its existing name,
+    e.g. **//""git remote rename <existingname> origin""//**;
+  else (yes)
+  endif
+endif
+
+  :When you have made commits that you are ready to
+   push, use **//""git push --set-upstream pmr""//**,
+   substituting your initials as appropriate;
+  :Thereafter, you can omit the **//""--set-upstream""//**
+   and simply use, e.g.: **//""git push pmr""//**;
+
+stop
+
+
+
+@enduml
+#+END_SRC
+
+#+results:
+[[file:git-flowchart.png]]
+file:tryout.png
