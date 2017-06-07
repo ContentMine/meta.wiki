@@ -31,6 +31,7 @@
 
 ## Submodules
 - https://longair.net/blog/2010/06/02/git-submodules-explained/
+- Some good points between the gripes: https://medium.com/@porteneuve/mastering-git-submodules-34c65e940407
 
 ## Security
 - https://mikegerwitz.com/papers/git-horror-story
