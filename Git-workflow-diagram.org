@@ -6,7 +6,7 @@
 *Caveat: this is an overview.* It outlines the relationship between the team's local and remote repositories. It does not replace [[https://github.com/ContentMine/meta/wiki/Good-guides-to-Git-and-Git-hosts][Git documentation]]. Sometimes, other commands or sequences of commands may preferably be substituted for the ones shown. For instance, ~git pull~ might be substituted with: ~git pull --rebase=preserve~; or with ~git fetch~, ~gitk~, and ~git merge <something>~; etc.
 
 #+ATTR_HTML: alt="Diagram of proposed Git workflow."
-[[https://raw.githubusercontent.com/wiki/ContentMine/meta/images/github-flow-diagram.png]]
+[[images/github-flow-diagram.png]]
 
 Editable [[http://ditaa.sourceforge.net/][ditaa]] code for above diagram:
 #+BEGIN_SRC ditaa :file github-flow-diagram.png
