@@ -35,3 +35,6 @@
 
 ## Security
 - https://mikegerwitz.com/papers/git-horror-story
+
+## [FLOSS](https://en.wikipedia.org/wiki/FLOSS) third-party tools
+- Manage multiple repositories simultaneously with [mr](https://joeyh.name/code/mr/)
