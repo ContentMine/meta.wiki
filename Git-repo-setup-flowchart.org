@@ -8,7 +8,7 @@ The [[https://github.com/ContentMine/meta/issues/11][proposed git workflow for t
 In order to set up suitable remote and local Git repositories for yourself, for any given module within the AMI stack (e.g. ~euclid~, or ~svg~), please follow this flowchart
 
 #+ATTR_HTML: alt="Flowchart showing steps to set up local and remote repos."
-[[https://raw.githubusercontent.com/wiki/ContentMine/meta/images/git-flowchart.png]]
+[[images/git-flowchart.png]]
 
 
 Editable [[http://plantuml.com][PlantUML]] code for above diagram:
@@ -23,15 +23,24 @@ start
 
 if (You already have your own Git remote for that AMI module?) then (no)
   :Browse to the GitHub page for that module\n(e.g. __https://github.com/ContentMine/svg__;
-  :Click the "Fork" button (near top right);
+  :Click the "Fork" button (near top right)
+   and wait for forking to complete;
 else (yes)
 endif
 
-  :Browse to the GitHub page for your own remote,
-   e.g. __https://github.com/petermr/svg__;
+  :If you are not already there, browse to the GitHub
+   page for your own remote, e.g.
+   __https://github.com/petermr/svg__;
   :Click the "Clone or download" button;
+
+if (How do you normally push to GitHub?) then (SSH)
   :In the drop-down, ensure that **Clone with SSH** is
    stated and the URL begins __git@github.com:...__;
+else (HTTPS)
+  :In the drop-down, ensure that **Clone with HTTPS** is
+   stated and the URL begins __https://github.com/...__;
+endif
+
   :Copy the URL to the clipboard;
 
 if (You already have a local repository to which you want to add //your// remote?) then (no)
@@ -54,7 +63,8 @@ endif
 
 if (Your local repository is aware of ContentMine's remote,
    e.g. __https://github.com/ContentMine/svg.git__) then (no)
-  :Browse to the GitHub page for that module\n(e.g. __https://github.com/ContentMine/svg__;
+  :Browse to the ContentMine GitHub page for that module, e.g.
+   __https://github.com/ContentMine/svg__;
   :Click the "Clone or download" button;
   :In the drop-down, ensure that **Clone with HTTPS** is
    stated and the URL begins __https://github.com/...__;
@@ -73,7 +83,7 @@ endif
    push, use **//""git push --set-upstream pmr""//**,
    substituting your initials as appropriate;
   :Thereafter, you can omit the **//""--set-upstream""//**
-   and simply use, e.g.: **//""git push pmr""//**;
+   and simply use, e.g.: **//""git push""//**;
 
 stop
 
@@ -83,5 +93,5 @@ stop
 #+END_SRC
 
 #+results:
-[[file:git-flowchart.png]]
+[[file:images/git-flowchart.png]]
 file:tryout.png
