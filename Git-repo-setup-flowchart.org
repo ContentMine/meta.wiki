@@ -23,8 +23,10 @@ start
 
 if (You already have your own Git remote for that AMI module?) then (no)
   :Browse to the GitHub page for that module\n(e.g. __https://github.com/ContentMine/svg__;
-  :Click the "Fork" button (near top right)
-   and wait for forking to complete;
+  :Click the "Fork" button (near top right);
+  :If GitHub asks you where to fork it to,
+   select your user account;
+  :Wait for forking to complete;
 else (yes)
 endif
 
