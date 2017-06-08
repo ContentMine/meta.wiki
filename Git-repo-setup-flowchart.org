@@ -21,13 +21,36 @@ start
 
   :Ensure you are logged in to GitHub;
 
-if (You already have your own Git remote for that AMI module?) then (no)
+if (You already have your own Git remote for that AMI module) then (no)
   :Browse to the GitHub page for that module\n(e.g. __https://github.com/ContentMine/svg__;
   :Click the "Fork" button (near top right);
   :If GitHub asks you where to fork it to,
    select your user account;
   :Wait for forking to complete;
 else (yes)
+
+  if (The remote in your namespace has
+      the name you want it to have) then (yes)
+  else (no)
+
+    if (The remote in your namespace
+        has machines visiting its URL,
+        so that URL must not change) then (yes)
+      :Perform switcheroo.
+       TODO: document this}
+    else (no)
+      :If you are not already there,
+       browse to the GitHub
+       page for your own remote, e.g.
+       __https://github.com/petermr/svg__;
+      :Click the "Settings" tab;
+      :Edit the "Repository name"
+       field to the appropriate
+       new value, and click "Rename";
+    endif
+
+  endif
+
 endif
 
   :If you are not already there, browse to the GitHub
@@ -35,7 +58,7 @@ endif
    __https://github.com/petermr/svg__;
   :Click the "Clone or download" button;
 
-if (How do you normally push to GitHub?) then (SSH)
+if (You normally push to GitHub via) then (SSH)
   :In the drop-down, ensure that **Clone with SSH** is
    stated and the URL begins __git@github.com:...__;
 else (HTTPS)
@@ -45,7 +68,7 @@ endif
 
   :Copy the URL to the clipboard;
 
-if (You already have a local repository to which you want to add //your// remote?) then (no)
+if (You already have a local repository to which you want to add //your// remote) then (no)
   :Use your CLI to (create and) navigate to the
    directory where you want to clone that remote;
   :At your CLI, run **//""git clone <url>""//**, pasting
@@ -81,6 +104,10 @@ else (yes)
   endif
 endif
 
+  :Ensure that all your local and remote branches have the desired names.
+   In particular, merge or rename any branches on your personal remote
+   that would otherwise block pushes due to conflicting changes. Detailed
+   instructions for doing so are out of scope for this flowchart.}
   :When you have made commits that you are ready to
    push, use **//""git push --set-upstream pmr""//**,
    substituting your initials as appropriate;
