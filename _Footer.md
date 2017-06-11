@@ -1,1 +1,1 @@
-The content of this wiki is (c) [ContentMine](http://contentmine.org). You may use it under the terms of the [Creative Commons Attribution 4.0 (CC BY 4.0) license](https://creativecommons.org/licenses/by/4.0/).
+The content of this wiki is &copy; [ContentMine](http://contentmine.org). You may use it under the terms of the [Creative Commons Attribution 4.0 (CC BY 4.0) license](https://creativecommons.org/licenses/by/4.0/).
